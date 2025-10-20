@@ -1,0 +1,7 @@
+name: Leaderboards
+version: '${version}'
+main: com.bluebed.leaderboards.Leaderboards
+api-version: '1.21'
+commands:
+  board:
+    description: board command
